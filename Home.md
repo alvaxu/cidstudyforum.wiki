@@ -10,3 +10,6 @@ Welcome to the cidstudyforum wiki!
 
 资料在 \\filer\cid\学习型论坛\2017\2017-12-14k8s学习资料 下
 
+
+test by zhaojiong
+
