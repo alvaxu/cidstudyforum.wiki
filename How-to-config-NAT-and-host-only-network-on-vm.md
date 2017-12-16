@@ -1,4 +1,4 @@
-# note： 用NAT网络实现共享上网（通过主机的上网卡），用host-only网卡为主机和各个虚机组成内网，但不能上网（故该网不设gateway)
+# 用NAT网络实现共享上网（通过主机的上网卡），用host-only网卡为主机和各个虚机组成内网，但不能上网（故该网不设gateway)
 1. 在主机上正确安装virtual box
 1. 网络全局设置如下图
 ![](https://github.com/alvaxu/cidstudyforum/blob/alvaxu/%E5%85%A8%E5%B1%801.png)
