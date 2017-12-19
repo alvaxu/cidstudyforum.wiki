@@ -2,7 +2,7 @@
 
 在新建的时候只能选择32位系统： 
 
-![](https://raw.githubusercontent.com/wiki/alvaxu/cidstudyforum/images/virtualbox_new.jpg)
+![](images/virtualbox_new.jpg)
 
 解决思路:  
 
@@ -11,4 +11,4 @@
 
 2.但win10的机子可能还会有问题，就是hyper-V服务会独占件虚拟化，我们需要在服务里面把hyper-V相关的服务都禁掉：
 
-![](https://raw.githubusercontent.com/wiki/alvaxu/cidstudyforum/images/WindowsServicesManager.jpg)
+![](images/WindowsServicesManager.jpg)
