@@ -2,7 +2,7 @@
 1. 在主机上正确安装virtual box
 2. 网络全局设置如下图
   ![](images/%E5%85%A8%E5%B1%801.png)
-  ![](images/%E5%85%A8%E5%B1%802.png)
+  ![](images/虚机网卡配置hostonly.png.png)
 3. 此时主机会虚拟出一块hostonly网卡,而NAT所用网卡则为与实际网卡共享，因此可通过该网卡访问internet
   ![](images/%E4%B8%BB%E6%9C%BAhostonly%E8%99%9A%E6%8B%9F%E7%BD%91%E5%8D%A1.png)
 4. 虚机网卡配置如下图
