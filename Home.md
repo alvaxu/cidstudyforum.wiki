@@ -2,7 +2,7 @@ Welcome to the cidstudyforum wiki!
 
 # #user story
 
-1. 作为软件开发管理部门，我希望我们团队能了解springcloud框架微服务发布到容器云平台的过程，以便于了解微服务运行环境和对DevOps有更深刻的了解
+1. 作为软件开发管理部门成员，我希望能了解springcloud框架微服务发布到容器云平台的过程，以便于了解微服务运行环境和对DevOps有更深刻的了解，符合部门的发展要求
 
    Action
 
@@ -16,7 +16,7 @@ Welcome to the cidstudyforum wiki!
 
    ​
 
-2. 作为微服务框架的制定部门，我希望我们团队了解springcloud微服务框架和istio (service mesh微服务框架)的异同点，以及istio对微服务治理的各种方法。以便于更好地制定springcloud微服务框架的使用指导书，并为未来制定基于service mesh微服务框架的使用指导书做好技术准备
+2. 作为微服务框架的制定部门的成员，我希望了解springcloud微服务框架和istio (service mesh微服务框架)的异同点，以及istio对微服务治理的各种方法。以便于更好地制定springcloud微服务框架的使用指导书，并为未来制定基于service mesh微服务框架的使用指导书做好技术准备
 
    Action
 
@@ -28,8 +28,13 @@ Welcome to the cidstudyforum wiki!
 
    ​
 
-3. 作为软件开发管理部门，我希望我们团队能掌握git和github的使用（此要求可以不列在backlog里）
+3. 作为软件开发管理部门的成员，我希望能掌握git和github的使用（Nice to have），为将来公司的项目使用或者迁移到git做好准备。  
 
+   Action
+
+   AC 1：了解GIT的基本原理和机制，熟悉基本的GIT命令  
+
+   AC 2：了解GIT的分支原理和常用分支策略最佳实践（有个人来讲讲最好）  
    ​
 
 资料在 \\filer\cid\学习型论坛\2017\2017-12-14k8s学习资料 下
