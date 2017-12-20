@@ -16,7 +16,7 @@ Welcome to the cidstudyforum wiki!
 
    ​
 
-2. 作为微服务框架的制定部门，我希望我们团队了解springcloud微服务框架和istio (service mesh微服务框架)的异同点，以及istio对微服务治理的各种方法。
+2. 作为微服务框架的制定部门，我希望我们团队了解springcloud微服务框架和istio (service mesh微服务框架)的异同点，以及istio对微服务治理的各种方法。以便于更好地制定springcloud微服务框架的使用指导书，并为未来制定基于service mesh微服务框架的使用指导书做好技术准备
 
    Action
 
@@ -24,7 +24,9 @@ Welcome to the cidstudyforum wiki!
 
    AC2: 以bookinfo为基础，学习istio的intelligent Routing等功能的实现。
 
-   AC3: 尝试将自己的微服务改成istio架构，实现应用各个功能
+   AC3: 尝试将自己的微服务改成istio架构，实现应用各个功能。
+
+   ​
 
 3. 作为软件开发管理部门，我希望我们团队能掌握git和github的使用（此要求可以不列在backlog里）
 
