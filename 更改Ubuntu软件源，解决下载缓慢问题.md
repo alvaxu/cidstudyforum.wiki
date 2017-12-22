@@ -1,5 +1,6 @@
 查看所用的源
 $ sudo vim /etc/apt/sources.list  
+(如果没装vim可以使用vi命令进行替代，如sudo vi /etc/apt/sources.list)
 
 由于安装的Ubuntu Server 16.04.1 LTS是英文版的，软件源就默认都是 us.archive.ubuntu.com（英国） 的，所以很慢。
 
