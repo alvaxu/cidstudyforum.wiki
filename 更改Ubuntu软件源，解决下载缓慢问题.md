@@ -10,12 +10,9 @@ $ sudo vim /etc/apt/sources.list
 
 
 1. 重命名原来的源作为备份：
-
-[plain] view plain copy
 $ sudo mv /etc/apt/sources.list sources.list_backup  
 
 2. 新建一个sources.list文件
-[plain] view plain copy
 $ sudo vim /etc/apt/sources.list  
 输入如下内容并保存退出：
 
