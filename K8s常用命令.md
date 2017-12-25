@@ -10,7 +10,7 @@ kubectl get --help
 kubectl get node
 
 ##获取集群中pod节点状态信息##
-kubectl get pod
+kubectl get pod podName
 
 ##查看pod状态及启动过程，常用于查错##
 kubectl describe pod podName
