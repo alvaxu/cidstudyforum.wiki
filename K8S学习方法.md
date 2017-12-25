@@ -1,12 +1,12 @@
 一、人员分组：
-我们一共分5组，每组共享一个进度(最好每个人机子上都能装):
+我们一共分5组，每组共享一个进度(最好每个人机子上都能装):  
 Liuyang,  malili, 
 Wangjian, zhangyijun
 Guiruiyu, zhaojiong
 Zhangtao Zhangxiaoying, lijiarong
 Zhangjun  sunpengfei，liyanjun
 
-二、User Stories：
+二、User Stories：  
 Story1: 作为软件开发管理部门成员，我希望能了解springcloud框架微服务发布到容器云平台的过程，以便于了解微服务运行环境和对DevOps有更深刻的了解，符合部门的发展要求
 Task 1：按照王春晓提供的文档和虚机镜像模板，安装k8s的master和node1到两个ubuntu虚机上（用oracle vm virtualbox管理器），了解k8s的基本操作工具kubectl等
 Task 2: 按照https://segmentfault.com/a/1190000004861499 和 http://blog.csdn.net/opensure/article/details/46595243 的指导，完成kubernetes实战-基于redis和docker的留言簿案例
@@ -22,14 +22,14 @@ Task 1：了解GIT的基本原理和机制，熟悉基本的GIT命令
 Task 2：分享GIT的分支原理和常用分支策略最佳实践
 Task 3：GIT的分支管理练习
 
-三、学习计划：
+三、学习计划：  
 因为工作原因，我们计划2周一个迭代，从下周开始第一个迭代
 下周一花半个小时召集所有人：1）刘洋帮助share一些基本概念和任务目标;  2)让团队了解学习协作的基本方法和规范。
 Sprint1：Story1
 Sprint2: 待定（Story2）
 Sprint3: 待定（Story3 etc.)
 
-四、学习方法：
+四、学习方法：  
 1. 站会：每周1，3，5早上9点半有一个10分钟左右的站会，每个组有一个人站出来花最多2分钟说一下1）昨天完成了什么？
 2）今天要接着学什么？
 3）遇到了哪些还没有解决的问题和障碍？
