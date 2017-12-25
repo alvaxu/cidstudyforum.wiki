@@ -1,33 +1,45 @@
 安装好k8s集群之后，我们常需要使用一些命令来查看k8s的集群状态，以下列举经常会使用的命令：
 
 ##获取kubectl命令帮助信息##
+
 kubectl --help
 
 ##获取kubectl命令帮助信息##
+
 kubectl get --help
 
 ##获取集群中节点及状态信息##
+
 kubectl get node
 
 ##获取集群中pod节点状态信息##
+
 kubectl get pod podName
 
 ##查看pod状态及启动过程，常用于查错##
+
 kubectl describe pod podName
 
 ##监控Pod状态的变化##
+
 kubectl get pod -w
 
 ##查看 Pod 的日志##
+
 kubectl logs podName
+
 kubectl logs my-pod -c containerName
+
 kubectl logs -f podName
+
 kubectl logs -f podName -c containerName
 
 ##创建k8s对象##
+
 kubectl create -f filePath/fileName
 
 ##删除k8s对象##
+
 kubectl delete -f filePath/fileName
 
 
