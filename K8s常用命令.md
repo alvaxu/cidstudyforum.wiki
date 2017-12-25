@@ -4,7 +4,7 @@
 
 kubectl --help
 
-##获取kubectl命令帮助信息##
+##获取kubectl get命令帮助信息##
 
 kubectl get --help
 
