@@ -51,7 +51,7 @@ kubectl delete -f filePath/fileName
 **PS:**
 可以通过安装kubeshell来获取命令的提示信息，可使用如下命令进行安装：
 1. 下载Pip：
-wget "https://pypi.python.org/packages/source/p/pip/pip-1.5.4.tar.gz#md5=834b2904f92d46aaa333267fb
+wget "https://pypi.python.org/packages/source/p/pip/pip-1.5.4.tar.gz#md5=834b2904f92d46aaa333267fb"
 
 2. 安装Pip：
 
