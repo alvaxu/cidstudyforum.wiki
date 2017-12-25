@@ -15,11 +15,26 @@ kubectl get pod podName
 ##查看pod状态及启动过程，常用于查错##
 kubectl describe pod podName
 
+##监控Pod状态的变化##
+kubectl get pod -w
+
+##查看 Pod 的日志##
+kubectl logs podName
+kubectl logs my-pod -c containerName
+kubectl logs -f podName
+kubectl logs -f podName -c containerName
+
 ##创建k8s对象##
 kubectl create -f filePath/fileName
 
 ##删除k8s对象##
 kubectl delete -f filePath/fileName
+
+
+
+
+
+
 
 **PS:**
 可以通过安装kubeshell来获取命令的提示信息，可使用如下命令进行安装：
