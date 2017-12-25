@@ -1,9 +1,13 @@
 一、人员分组：  
 我们一共分5组，每组共享一个进度(最好每个人机子上都能装):  
-Liuyang,  malili, 
-Wangjian, zhangyijun
-Guiruiyu, zhaojiong
-Zhangtao Zhangxiaoying, lijiarong
+Liuyang,  malili,   
+
+Wangjian, zhangyijun  
+
+Guiruiyu, zhaojiong  
+
+Zhangtao Zhangxiaoying, lijiarong   
+
 Zhangjun  sunpengfei，liyanjun
 
 二、User Stories：  
