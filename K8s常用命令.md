@@ -63,3 +63,9 @@ python setup.py install
 
 3. 安装kube-shell
 pip install kube-shell
+
+
+
+##更多命令，可参考如下链接##
+
+https://jimmysong.io/kubernetes-handbook/guide/using-kubectl.html
