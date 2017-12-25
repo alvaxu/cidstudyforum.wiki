@@ -28,7 +28,9 @@ wget "https://pypi.python.org/packages/source/p/pip/pip-1.5.4.tar.gz#md5=834b290
 
 2. 安装Pip：
 tar -xzvf pip-1.5.4.tar.gz
+
 cd pip-1.5.4
+
 python setup.py install
 
 3. 安装kube-shell
