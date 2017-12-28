@@ -10,6 +10,6 @@
 5. 如果日志中的问题无法解决或者摸不着头脑，可以直接删除该pod，kubernetes会再根据配置重新创建，配置没问题的话一般重新创建出来的就是好用的了（记得喊阿阿弥托福）:  
    kubectl delete pod [ThePodName] -n [Namespace]  
 6. 如果还是不能解决问题，请尝试重启master或者相关的node系统^^  
-7. 如果没用，（限无数据学习环境）请尝试用kubectl删除RC,service等相关配置，如果是系统级服务，比如flannel,再查找系统存储中的配置文件夹并删除相关文件，然后用kubectl重新创建一遍。  
+7. 如果还是没用，（限无数据学习环境）请尝试用kubectl删除RC,service等相关配置，如果是系统级服务，比如flannel,再查找系统存储中的配置文件夹并删除相关文件，然后用kubectl重新创建一遍。  
 8. 寻求更多其他帮助比如找人或者在社区（比如[stackoverflow](https://stackoverflow.com/questions/tagged/kubernetes?mixed=1)）提问，问题总是能解决的，实在解决不了，那只就能终极大杀器--重装。  
 自己虽然通过以上步骤解决了一些问题，但因为学习时间和对kubernetes的理解都非常有限，希望大家能补充纠正或者告诉我这不是个问题没啥用我来删掉。
