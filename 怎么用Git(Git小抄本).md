@@ -635,14 +635,12 @@ git flow hotfix finish VERSION
 
 
 ### Commands
-<p align="center">
-    <img alt="Git" src="/images/git-flow-commands.png" height="270" width="460">
-</p>
+
+![git](../images/git-flow-commands.png)
 <hr>
 
 ### Git flow schema
 
-<p align="center">
-    <img alt="Git" src="/images/git-flow-commands-without-flow.png">
-</p>
+![git](../images/git-flow-commands-without-flow.png)
+
 <hr>
