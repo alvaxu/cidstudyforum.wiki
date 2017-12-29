@@ -636,11 +636,11 @@ git flow hotfix finish VERSION
 
 ### Commands
 
-![git](../images/git-flow-commands.png)
+![git](images/git-flow-commands.png)
 <hr>
 
 ### Git flow schema
 
-![git](../images/git-flow-commands-without-flow.png)
+![git](images/git-flow-commands-without-flow.png)
 
 <hr>
