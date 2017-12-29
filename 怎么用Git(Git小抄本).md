@@ -634,7 +634,7 @@ git flow hotfix finish VERSION
 ---
 
 
-### Commands
+### Git flow Commands
 
 ![git](images/git-flow-commands.png)
 <hr>
