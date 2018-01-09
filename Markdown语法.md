@@ -13,14 +13,7 @@
 <span>##### 这是5个#号的标题</span>
 <span>###### 这是6个#号的标题</span>
 </code></pre>
-<p>GitBook支持一种显式方式设置头部ID。大括号中使用<code>#</code>号来设置ID值(大括号前必须有一个空格)，例如：</p>
-<pre><code><span>Hello {#id}
------</span>
 
-<span># Hello {#id}</span>
-
-<span># Hello # {#id}</span>
-</code></pre>
 <h3 id="paragraphs">段落和换行符 </h3>
 <p>段落是一个或多个连续的文本行，由一个或多个空白行分隔。</p>
 <pre>
@@ -174,20 +167,10 @@ require 'redcarpet'
 markdown = Redcarpet.new("Hello World!")
 puts markdown.to_html
 ```
-</code></pre><h5 id="内联代码">内联代码</h5>
-<p>文本短语可以通过用反引号包围它们来标记为代码, 下面的<code>gitbook</code>和<code>text</code>就是个例子：</p>
-<pre><code> 使用`gitbook`在markdown中转换`text`
- 语法到HTML。
-</code></pre><h3 id="footnotes">脚注 </h3>
-<p>GitBook支持简单的脚注语法。 
-脚注是对当前整个页面有效。</p>
-<p>脚注参考前的文本。<sup><a id="reffn_a2" href="#fn_a2">a2</a></sup></p>
-<pre><code>脚注参考前的文本。[^2]
-
-[<span>^2</span><span>]:评论要包括在脚注中。</span>
 </code></pre>
+
 <h3 id="html">HTML </h3>
-<p>GitBook支持在您的文本中使用原始HTML，不处理HTML中的Markdown语法：</p>
+<p>Markdown支持原始HTML，不会处理HTML中的Markdown语法：</p>
 <div>
 Markdown这里不会**解析**
 </div>
