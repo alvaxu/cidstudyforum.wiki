@@ -11,6 +11,8 @@
 
   + [K8S学习方法](https://github.com/alvaxu/cidstudyforum/wiki/K8S%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95)  
 
+  + [K8S学习迭代DOD和DOR](https://github.com/alvaxu/cidstudyforum/wiki/K8S%E5%AD%A6%E4%B9%A0%E8%BF%AD%E4%BB%A3DOD%E5%92%8CDOR)  
+
 ## 基础环境常见问题  
 
   + [虚拟机推荐网络配置](https://github.com/alvaxu/cidstudyforum/wiki/How-to-config-NAT-and-host-only-network-on-vm)  
