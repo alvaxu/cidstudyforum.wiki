@@ -1,7 +1,7 @@
 ## WIKI目录：请在添加一个wiki页面的同时更新此目录
   更新方法：  
    1. 编辑此Home页面；  
-   2. 将页面标题和超链接按照现有的格式放在相应的分类下，如果必要，可以修改分类或者创建一个新的分类来归整。  
+   2. 将wiki页面标题和超链接按照现有的格式放在相应的分类下，如果必要，可以修改分类或者创建一个新的分类来归整。  
 
 更新负责人：全体CID同事
 
@@ -9,7 +9,7 @@
 
   + [K8S学习初始UserStory](https://github.com/alvaxu/cidstudyforum/wiki/K8S%E5%AD%A6%E4%B9%A0%E5%88%9D%E5%A7%8BUserStory)  
 
-  + [K8S学习初方法](https://github.com/alvaxu/cidstudyforum/wiki/K8S%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95)  
+  + [K8S学习方法](https://github.com/alvaxu/cidstudyforum/wiki/K8S%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95)  
 
 ## 基础环境常见问题  
 
