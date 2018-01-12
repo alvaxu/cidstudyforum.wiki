@@ -26,38 +26,12 @@ docker run -it --rm -m 100M --memory-swap -1 ubuntu-stress:latest /bin/bash
 apiVersion: v1
 kind: LimitRange
 metadata:
-  name: mylimits
+  name: mem-limit-range
 spec:
   limits:
-  - max:
-      cpu: "2"
-      memory: 1Gi
-    min:
-      cpu: 200m
-      memory: 6Mi
-    type: Pod
-
   - default:
-      cpu: 300m
-      memory: 200Mi
+      memory: 512Mi
     defaultRequest:
-      cpu: 200m
-      memory: 100Mi
-    max:
-      cpu: "2"
-      memory: 1Gi
-    min:
-      cpu: 100m
-      memory: 3Mi
+      memory: 256Mi
     type: Container
-
-Pod相关限制：
-cpu最大限制2核, 最小200MHZ
-内存最大限制1G, 最小6M
-
-Container相关限制：
-cpu最大限制2核, 最小200MHZ
-内存最大限制1G, 最小6M
-
-默认启动cpu最大限制300MHZ, 内存最大限制200M
 
