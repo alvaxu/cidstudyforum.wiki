@@ -23,7 +23,6 @@ docker run -it --rm -m 100M --memory-swap -1 ubuntu-stress:latest /bin/bash
 更多参数可参考docker run --help命令
 
 2.  k8s中设置pod及container的内存及CPU使用，k8s中定义了limits对象，用于对container和pod进行资源使用的限制，举例如下：
-##############################
 apiVersion: v1
 kind: LimitRange
 metadata:
@@ -51,7 +50,7 @@ spec:
       cpu: 100m
       memory: 3Mi
     type: Container
-##############################
+
 Pod相关限制：
 cpu最大限制2核, 最小200MHZ
 内存最大限制1G, 最小6M
