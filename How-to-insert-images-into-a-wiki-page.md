@@ -5,6 +5,8 @@
    _git config --global user.name "Your Name"_  
    _git config --global user.email  you@example.com_
 
+3. pull the latest version to your local machine, please always do this before you push anything:  
+   _git pull_
 3. go to the repository and copy your images into the [image] folder of the repository - Please **BE CAREFUL** here, use Chinese words as image name would cause issues.  
    _cd cidstudyforum.wiki_  
    _cp C:\Users\zhangtao6\Desktop\WindowsServicesManager.jpg images/_
