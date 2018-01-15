@@ -1,44 +1,53 @@
-Welcome to the cidstudyforum wiki!
+## WIKI目录：请在添加一个wiki页面的同时更新此目录
+  更新方法：  
+   1. 编辑此Home页面；  
+   2. 将wiki页面标题和超链接按照现有的格式放在相应的分类下，如果必要，可以修改分类或者创建一个新的分类来归整。  
 
-# #user story
+更新负责人：全体CID同事
 
-1. 作为软件开发管理部门成员，我希望能了解springcloud框架微服务发布到容器云平台的过程，以便于了解微服务运行环境和对DevOps有更深刻的了解，符合部门的发展要求
+## K8S学习目标  
 
-   Action
+  + [K8S学习初始UserStory](https://github.com/alvaxu/cidstudyforum/wiki/K8S%E5%AD%A6%E4%B9%A0%E5%88%9D%E5%A7%8BUserStory)  
 
-   AC 1：按照王春晓提供的文档和虚机镜像模板，安装k8s的master和node1到两个ubuntu虚机上（用oracle vm virtualbox管理器），了解k8s的基本操作工具kubectl等
+  + [K8S学习方法](https://github.com/alvaxu/cidstudyforum/wiki/K8S%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95)  
 
-   AC 2: 按照https://segmentfault.com/a/1190000004861499 和 http://blog.csdn.net/opensure/article/details/46595243 的指导，完成kubernetes实战-基于redis和docker的留言簿案例
+  + [K8S学习迭代DOD和DOR](https://github.com/alvaxu/cidstudyforum/wiki/K8S%E5%AD%A6%E4%B9%A0%E8%BF%AD%E4%BB%A3DOD%E5%92%8CDOR)  
 
-   AC 3: 将自开发的微服务做成镜像，并部署到k8s 容器环境中，在K8S环境中演示微服务功能
+## 基础环境常见问题  
 
-   ​
+  + [虚拟机推荐网络配置](https://github.com/alvaxu/cidstudyforum/wiki/How-to-config-NAT-and-host-only-network-on-vm)  
 
-   ​
+  + [虚拟机无法装64位系统怎么办](https://github.com/alvaxu/cidstudyforum/wiki/%E5%9C%A8virtualbox%E9%87%8C%E5%AE%89%E8%A3%85%E8%99%9A%E6%9C%BA%E6%97%A0%E6%B3%95%E9%80%89%E6%8B%A964%E4%BD%8D%E7%B3%BB%E7%BB%9F%E6%80%8E%E4%B9%88%E5%8A%9E)  
 
-2. 作为微服务框架的制定部门的成员，我希望了解springcloud微服务框架和istio (service mesh微服务框架)的异同点，以及istio对微服务治理的各种方法。以便于更好地制定springcloud微服务框架的使用指导书，并为未来制定基于service mesh微服务框架的使用指导书做好技术准备
+  + [虚拟机无法上网怎么办](https://github.com/alvaxu/cidstudyforum/wiki/%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%97%A0%E6%B3%95%E4%B8%8A%E7%BD%91%E7%9A%84%E9%97%AE%E9%A2%98)  
 
-   Action
+  + [更改ubuntu软件源解决apt下载缓慢问题](https://github.com/alvaxu/cidstudyforum/wiki/%E6%9B%B4%E6%94%B9Ubuntu%E8%BD%AF%E4%BB%B6%E6%BA%90%EF%BC%8C%E8%A7%A3%E5%86%B3%E4%B8%8B%E8%BD%BD%E7%BC%93%E6%85%A2%E9%97%AE%E9%A2%98)  
 
-   AC1 :按照https://istio.io/docs/guides/bookinfo.html#running-on-kubernetes 的指导，在k8s环境上完成istio0.2.4的安装，完成Bookinfo应用案例的部署。
+  + [配置阿里云容器镜像解决镜像下载缓慢问题](https://github.com/alvaxu/cidstudyforum/wiki/%E9%85%8D%E7%BD%AE%E9%98%BF%E9%87%8C%E4%BA%91%E5%AE%B9%E5%99%A8%E9%95%9C%E5%83%8F)  
 
-   AC2: 以bookinfo为基础，学习istio的intelligent Routing等功能的实现。
+## Docker练习指导与常见问题
 
-   AC3: 尝试将自己的微服务改成istio架构，实现应用各个功能。
+  + 暂无
 
-   ​
+## K8S练习指导与常见问题
 
-3. 作为软件开发管理部门的成员，我希望能掌握git和github的使用（Nice to have），为将来公司的项目使用或者迁移到git做好准备。  
+  + [K8S常用命令](https://github.com/alvaxu/cidstudyforum/wiki/K8s%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)  
 
-   Action
+  + [POD不在running状态的问题](https://github.com/alvaxu/cidstudyforum/wiki/%E5%A6%82%E6%9E%9C%E6%9C%89POD%E5%87%BA%E9%97%AE%E9%A2%98%E4%B8%8D%E5%9C%A8running%E7%8A%B6%E6%80%81%E5%B0%9D%E8%AF%95%E8%A7%A3%E5%86%B3%E6%AD%A5%E9%AA%A4(beta))  
 
-   AC 1：了解GIT的基本原理和机制，熟悉基本的GIT命令  
+## GIT练习指导与常见问题
 
-   AC 2：了解GIT的分支原理和常用分支策略最佳实践（有个人来讲讲最好）  
-   ​
+  + [Git基本命令](https://github.com/alvaxu/cidstudyforum/wiki/%E6%80%8E%E4%B9%88%E7%94%A8Git(Git%E5%B0%8F%E6%8A%84%E6%9C%AC))
 
-资料在 \\filer\cid\学习型论坛\2017\2017-12-14k8s学习资料 下
+## Istio练习指导与常见问题
 
+  + 暂无
+
+## 其他问题与解决
+
+  + [怎么给wiki里面添加图片](https://github.com/alvaxu/cidstudyforum/wiki/How-to-insert-images-into-a-wiki-page)  
+
+  + [Markdown语法](https://github.com/alvaxu/cidstudyforum/wiki/Markdown%E8%AF%AD%E6%B3%95)
 
 
 
