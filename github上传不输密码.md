@@ -3,7 +3,7 @@
 
 【Step1-创建密钥】Generate SSH KEY 
 
-![综合图](images/g1.png)
+[![综合图](images/g1.png)
 
 【Step2-添加密钥】去你的代码托管服务器，你的账号设置中，添加它。 
 
