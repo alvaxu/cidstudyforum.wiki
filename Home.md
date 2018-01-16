@@ -51,11 +51,7 @@
   + 暂无
 
 ## 其他问题与解决
-  + [怎么创建一篇wiki](https://github.com/alvaxu/cidstudyforum/wiki/%E5%A6%82%E4%BD%95%E5%88%9B%E5%BB%BA%E4%B8%80%E7%AF%87wiki)  
 
-  + [怎么给wiki里面添加图片](https://github.com/alvaxu/cidstudyforum/wiki/How-to-insert-images-into-a-wiki-page)  
-
-  + [Markdown语法](https://github.com/alvaxu/cidstudyforum/wiki/Markdown%E8%AF%AD%E6%B3%95)
 
 
 
