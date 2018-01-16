@@ -5,6 +5,13 @@
 
 更新负责人：全体CID同事
 
+## 基本使用
+  + [怎么创建一篇wiki](https://github.com/alvaxu/cidstudyforum/wiki/%E5%A6%82%E4%BD%95%E5%88%9B%E5%BB%BA%E4%B8%80%E7%AF%87wiki)  
+
+  + [怎么给wiki里面添加图片](https://github.com/alvaxu/cidstudyforum/wiki/How-to-insert-images-into-a-wiki-page)  
+
+  + [Markdown语法](https://github.com/alvaxu/cidstudyforum/wiki/Markdown%E8%AF%AD%E6%B3%95)
+
 ## K8S学习目标  
 
   + [K8S学习初始UserStory](https://github.com/alvaxu/cidstudyforum/wiki/K8S%E5%AD%A6%E4%B9%A0%E5%88%9D%E5%A7%8BUserStory)  
