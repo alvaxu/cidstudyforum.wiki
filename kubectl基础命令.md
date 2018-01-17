@@ -27,7 +27,7 @@ $ kubectl delete pod,service baz foo            # 删除资源名字是baz和foo
 $ kubectl delete pods,services -l name=myLabel  # 删除label为name=myLabel的资源
 ```
 
-##get
+## get
 
 ```
 $ kubectl get services                          # 列出所有 namespace 中的所有 service
@@ -36,7 +36,7 @@ $ kubectl get pods -o wide                      # 列出所有 pod 并显示详�
 $ kubectl get deployment my-dep                 # 列出指定 deployment
 ```
 
-##describe
+## describe
 
 ```
 # 使用详细输出来描述资源
@@ -44,14 +44,14 @@ $ kubectl describe nodes my-node
 $ kubectl describe pods my-pod
 ```
 
-##replace
+## replace
 
 ```
 $ kubectl replace -f ./pod.json                # 替换资源
 $ kubectl replace --force -f ./pod.json        # 强制替换，删除后重新创建资源。会导致服务中断。
 ```
 
-##label
+## label
 
 ```
 $ kubectl label pods my-pod new-label=awesome                      # 添加标签
