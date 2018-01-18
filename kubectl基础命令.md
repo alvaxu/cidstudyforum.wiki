@@ -1,4 +1,3 @@
-# Kubectl基础命令
 
 ## create
 
