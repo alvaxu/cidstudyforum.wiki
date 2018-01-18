@@ -10,12 +10,10 @@ $ kubectl create -f ./dir                        # 使用目录下的所有清�
 ## scale
 
 ```
-$ kubectl scale --replica=3 rs/foo               # 把名字叫foo的replicaSet资源的数量调整到3个
-# 如果当前名字叫mysql的deployment副本数是2个的话，调整到3个
-$ kubectl scale --current-replicas=2 --replicas=3 deployment/mysql 
-# 根据foo.yaml指定的类型和名字，把相应的资源数调整到3个
-$ kubectl scale --replicas=3 -f foo.yaml        
-$ kubectl sacle --replicas=5 rc/foo rc/bar rc/baz # 调整多个资源的资源数 
+$ kubectl scale --replica=3 rs/foo                                    # 把名字叫foo的replicaSet资源的数量调整到3个
+$ kubectl scale --current-replicas=2 --replicas=3 deployment/mysql    # 如果当前名字叫mysql的deployment副本数是2个的话，调整到3个
+$ kubectl scale --replicas=3 -f foo.yaml                              # 根据foo.yaml指定的类型和名字，把相应的资源数调整到3个 
+$ kubectl sacle --replicas=5 rc/foo rc/bar rc/baz                     # 调整多个资源的资源数 
 ```
 
 ## delete
