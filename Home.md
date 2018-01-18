@@ -40,7 +40,7 @@
 
   + [K8S常用命令](https://github.com/alvaxu/cidstudyforum/wiki/K8s%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)  
   + [kubectl基础命令](https://github.com/alvaxu/cidstudyforum/wiki/kubectl%E5%9F%BA%E7%A1%80%E5%91%BD%E4%BB%A4)
-
+  + [K8S创建资源yaml文件详解](https://github.com/alvaxu/cidstudyforum/wiki/K8S%E5%88%9B%E5%BB%BA%E5%AF%B9%E8%B1%A1Yaml%E6%96%87%E4%BB%B6%E8%AF%A6%E8%A7%A3)  
   + [POD不在running状态的问题](https://github.com/alvaxu/cidstudyforum/wiki/%E5%A6%82%E6%9E%9C%E6%9C%89POD%E5%87%BA%E9%97%AE%E9%A2%98%E4%B8%8D%E5%9C%A8running%E7%8A%B6%E6%80%81%E5%B0%9D%E8%AF%95%E8%A7%A3%E5%86%B3%E6%AD%A5%E9%AA%A4(beta))  
 
 ## GIT练习指导与常见问题
