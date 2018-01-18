@@ -50,7 +50,7 @@ $ kubectl replace --force -f ./pod.json        # 强制替换，删除后重新�
 ## label
 
 ```
-$ kubectl label pods my-pod new-label=awesome                      # 添加标签
+$ kubectl label pods my-pod new-label=awesome                      # 添加额外的新标签
 ```
 
 ## logs
