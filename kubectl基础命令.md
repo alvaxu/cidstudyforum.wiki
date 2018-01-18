@@ -36,8 +36,8 @@ $ kubectl get deployment my-dep                 # 列出指定 deployment
 ## describe
 
 ```
-# 使用详细输出来描述资源
-$ kubectl describe nodes my-node
+
+$ kubectl describe nodes my-node     # 使用详细输出来描述资源
 $ kubectl describe pods my-pod
 ```
 
