@@ -56,3 +56,11 @@ $ kubectl replace --force -f ./pod.json        # 强制替换，删除后重新�
 ```
 $ kubectl label pods my-pod new-label=awesome                      # 添加标签
 ```
+
+## logs
+```
+$ kubectl logs my-pod                                 # dump 输出 pod 的日志（stdout）
+$ kubectl logs my-pod -c my-container                 # dump 输出 pod 中容器的日志（stdout，pod 中有多个容器的情况下使用）
+$ kubectl logs -f my-pod                              # 流式输出 pod 的日志（stdout）
+$ kubectl logs -f my-pod -c my-container              # 流式输出 pod 中容器的日志（stdout，pod 中有多个容器的情况下使用）
+```
