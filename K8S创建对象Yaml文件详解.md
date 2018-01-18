@@ -170,22 +170,24 @@ spec:#specification of the resource content 指定该资源的内容
 
 ## 创建Service
 ```
-kind: Service
 apiVersion: v1
+kind: Service     
 metadata:
-  name: my-service
+  name: my-service           #service名称
+  labels：
+    name：my-service         #自定义标签
 spec:
   selector:
-    app: MyApp
+    app: MyApp               #请求代理具有标签“app=MyApp”的POD上
   ports:
     - protocol: TCP
       port: 80
-      targetPort: 9376
+      targetPort: 9376       #需要转发到后端POD的端口号        
       nodePort: 30061
   clusterIP: 10.0.171.239
   loadBalancerIP: 78.11.24.19
-  type: LoadBalancer
-status:
+  type: LoadBalancer         #service的类型、访问方式。一般为nodePort、ClusterIP、LoadBalancer，这里是使用外部负载均衡器的云提供商的服务
+status:                      #type=LoadBalancer时，才用到，用于指定外部负载均衡器IP地址
   loadBalancer:
     ingress:
       - ip: 146.148.47.155
