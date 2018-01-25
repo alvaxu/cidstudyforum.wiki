@@ -1,4 +1,4 @@
-
+reference： [https://www.linkedin.com/pulse/sprint-review-vs-retrospective-aprajay-verma]（https://www.linkedin.com/pulse/sprint-review-vs-retrospective-aprajay-verma）
 
 ![](images/sprint.jpg)
 
