@@ -53,6 +53,6 @@
 
 ## 其他问题与解决
 
-  +[sprint three meetings'definition]
-
+  + [sprint three meetings'definition]
+(https://github.com/alvaxu/cidstudyforum/wiki/Sprint)
 
