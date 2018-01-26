@@ -11,9 +11,10 @@ The sprint retrospective meeting is time boxed to 3 hours. It is attended only b
 1) What went well during the sprint?
 2) What could be improved in the next sprint?
 
-a. The scrum master writes down the team’s answers in summary form.
-b. The team prioritizes in which order it wants to talk about the potential improvements.
-c. The scrum master is not in this meeting to provide answers, but to facilitate the team’s search for better ways for the scrum process to work for it.
+1. The scrum master writes down the team’s answers in summary form.
+
+2. The team prioritizes in which order it wants to talk about the potential improvements.
+3. The scrum master is not in this meeting to provide answers, but to facilitate the team’s search for better ways for the scrum process to work for it.
 
 
 # Sprint Review:
@@ -34,6 +35,6 @@ All team members are required to attend the daily scrum. Anyone else (for exampl
 
 The daily scrum is not used as a problem-solving or issue resolution meeting. Issues that are raised are taken offline and usually dealt with by the relevant sub-group immediately after the daily scrum. During the daily scrum each team member provides answers to the following three questions:
 
-a. What did you do yesterday?
-b. What will you do today?
-c. Are there any impediments in your way?
+1.  What did you do yesterday?
+2. What will you do today?
+3.  Are there any impediments in your way?
