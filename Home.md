@@ -43,6 +43,10 @@
   + [K8S创建资源yaml文件详解](https://github.com/alvaxu/cidstudyforum/wiki/K8S%E5%88%9B%E5%BB%BA%E5%AF%B9%E8%B1%A1Yaml%E6%96%87%E4%BB%B6%E8%AF%A6%E8%A7%A3)  
   + [POD不在running状态的问题](https://github.com/alvaxu/cidstudyforum/wiki/%E5%A6%82%E6%9E%9C%E6%9C%89POD%E5%87%BA%E9%97%AE%E9%A2%98%E4%B8%8D%E5%9C%A8running%E7%8A%B6%E6%80%81%E5%B0%9D%E8%AF%95%E8%A7%A3%E5%86%B3%E6%AD%A5%E9%AA%A4(beta))  
 
+## 微服务发布
+
+  + [微服务发布](https://github.com/alvaxu/cidstudyforum/wiki/%E5%BE%AE%E6%9C%8D%E5%8A%A1%E5%8F%91%E5%B8%83) 
+
 ## GIT练习指导与常见问题
 
   + [Git基本命令](https://github.com/alvaxu/cidstudyforum/wiki/%E6%80%8E%E4%B9%88%E7%94%A8Git(Git%E5%B0%8F%E6%8A%84%E6%9C%AC))
