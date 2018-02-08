@@ -46,7 +46,7 @@
 ## 微服务发布
 
   + [使用Eureka 发布过程](https://github.com/alvaxu/cidstudyforum/wiki/%E4%BD%BF%E7%94%A8Eureka-%E5%8F%91%E5%B8%83%E8%BF%87%E7%A8%8B) 
-  + [使用K8S DNS 发布过程]（https://github.com/alvaxu/cidstudyforum/wiki/%E4%BD%BF%E7%94%A8K8S-DNS-%E5%8F%91%E5%B8%83%E8%BF%87%E7%A8%8B）
+  + [使用K8S DNS 发布过程](https://github.com/alvaxu/cidstudyforum/wiki/%E4%BD%BF%E7%94%A8K8S-DNS-%E5%8F%91%E5%B8%83%E8%BF%87%E7%A8%8B) 
 
 ## GIT练习指导与常见问题
 
