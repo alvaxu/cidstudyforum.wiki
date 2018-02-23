@@ -1,7 +1,9 @@
-## WIKI目录：请在添加一个wiki页面的同时更新此目录
+## WIKI目录：请在添加一个wiki页面或者上传了一个文件文档的同时更新此目录
   更新方法：  
    1. 编辑此Home页面；  
-   2. 将wiki页面标题和超链接按照现有的格式放在相应的分类下，如果必要，可以修改分类或者创建一个新的分类来归整。  
+   2. 如果是添加了wiki, 请将wiki页面标题和超链接按照现有的格式放在相应的分类下；  
+      如果是添加了文件文档，请将文档在GIT仓库中的超链接按照现有的格式放在相应的分类下，在标题前加上[文档：]以作标记；  
+      如果必要，可以修改分类或者创建一个新的分类来归整；  
 
 更新负责人：全体CID同事
 
@@ -34,7 +36,7 @@
 
 ## Docker练习指导与常见问题
 
-  +   [Docker Registry 分享文档](https://github.com/alvaxu/cidstudyforum/blob/master/Docker%20Registry%20%E5%88%86%E4%BA%AB%E6%96%87%E6%A1%A3.docx)
+  +   [文档：Docker Registry 分享文档](https://github.com/alvaxu/cidstudyforum/blob/master/Docker%20Registry%20%E5%88%86%E4%BA%AB%E6%96%87%E6%A1%A3.docx)
 
 ## K8S练习指导与常见问题
 
