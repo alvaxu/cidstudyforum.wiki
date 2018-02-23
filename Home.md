@@ -34,7 +34,7 @@
 
 ## Docker练习指导与常见问题
 
-  + 暂无
+  +   [Docker Registry 分享文档](https://github.com/alvaxu/cidstudyforum/blob/master/Docker%20Registry%20%E5%88%86%E4%BA%AB%E6%96%87%E6%A1%A3.docx)
 
 ## K8S练习指导与常见问题
 
