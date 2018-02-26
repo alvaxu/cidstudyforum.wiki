@@ -4,9 +4,12 @@
 
 Kubernetes DNS pod 中包括 3 个容器：
 
-    kubedns：kubedns 进程监视 Kubernetes master 中的 Service 和 Endpoint 的变化，并维护内存查找结构来服务DNS请求。
-    dnsmasq：dnsmasq 容器添加 DNS 缓存以提高性能。
-    sidecar：sidecar 容器在执行双重健康检查（针对 dnsmasq 和 kubedns）时提供单个健康检查端点（监听在10054端口）。
+    kubedns：kubedns 进程监视 Kubernetes master 中的 Service 和 Endpoint 的变化，并维护内存查找结构来服务DNS请求。如下：
+![](https://github.com/alvaxu/cidstudyforum/blob/master/image/kube-dns-pod_kubedns.jpg)
+    dnsmasq：dnsmasq 容器添加 DNS 缓存以提高性能。如下：
+![](https://github.com/alvaxu/cidstudyforum/blob/master/image/kube-dns-pod_dnsmasq.jpg)
+    sidecar：sidecar 容器在执行双重健康检查（针对 dnsmasq 和 kubedns）时提供单个健康检查端点（监听在10054端口）。如下：
+![](https://github.com/alvaxu/cidstudyforum/blob/master/image/kube-dns-pod_sidecar.jpg)
 
 DNS pod 具有静态 IP 并作为 Kubernetes 服务暴露出来。该静态 IP 分配后，kubelet 会将使用 --cluster-dns = <dns-service-ip> 标志配置的 DNS 传递给每个容器。
 
