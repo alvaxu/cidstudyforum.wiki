@@ -1,7 +1,9 @@
-## WIKI目录：请在添加一个wiki页面的同时更新此目录
+## WIKI目录：请在添加一个wiki页面或者上传了一个文件文档的同时更新此目录
   更新方法：  
    1. 编辑此Home页面；  
-   2. 将wiki页面标题和超链接按照现有的格式放在相应的分类下，如果必要，可以修改分类或者创建一个新的分类来归整。  
+   2. 如果是添加了wiki, 请将wiki页面标题和超链接按照现有的格式放在相应的分类下；  
+      如果是添加了文件文档，请将文档在GIT仓库中的超链接按照现有的格式放在相应的分类下，在标题前加上[文档：]以作标记；  
+      如果必要，可以修改分类或者创建一个新的分类来归整；  
 
 更新负责人：全体CID同事
 
@@ -34,7 +36,7 @@
 
 ## Docker练习指导与常见问题
 
-  + 暂无
+  +   [文档：Docker Registry 分享文档](https://github.com/alvaxu/cidstudyforum/blob/master/Docker%20Registry%20%E5%88%86%E4%BA%AB%E6%96%87%E6%A1%A3.docx)
 
 ## K8S练习指导与常见问题
 
@@ -42,6 +44,11 @@
   + [kubectl基础命令](https://github.com/alvaxu/cidstudyforum/wiki/kubectl%E5%9F%BA%E7%A1%80%E5%91%BD%E4%BB%A4)
   + [K8S创建资源yaml文件详解](https://github.com/alvaxu/cidstudyforum/wiki/K8S%E5%88%9B%E5%BB%BA%E5%AF%B9%E8%B1%A1Yaml%E6%96%87%E4%BB%B6%E8%AF%A6%E8%A7%A3)  
   + [POD不在running状态的问题](https://github.com/alvaxu/cidstudyforum/wiki/%E5%A6%82%E6%9E%9C%E6%9C%89POD%E5%87%BA%E9%97%AE%E9%A2%98%E4%B8%8D%E5%9C%A8running%E7%8A%B6%E6%80%81%E5%B0%9D%E8%AF%95%E8%A7%A3%E5%86%B3%E6%AD%A5%E9%AA%A4(beta))  
+
+## 微服务发布
+
+  + [使用Eureka 发布过程](https://github.com/alvaxu/cidstudyforum/wiki/%E4%BD%BF%E7%94%A8Eureka-%E5%8F%91%E5%B8%83%E8%BF%87%E7%A8%8B) 
+  + [使用K8S DNS 发布过程](https://github.com/alvaxu/cidstudyforum/wiki/%E4%BD%BF%E7%94%A8K8S-DNS-%E5%8F%91%E5%B8%83%E8%BF%87%E7%A8%8B) 
 
 ## GIT练习指导与常见问题
 
@@ -53,6 +60,5 @@
 
 ## 其他问题与解决
 
-
-
+  + [sprint three meetings'definition](https://github.com/alvaxu/cidstudyforum/wiki/Sprint)
 
