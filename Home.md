@@ -47,6 +47,7 @@
   + [kubectl基础命令](https://github.com/alvaxu/cidstudyforum/wiki/kubectl%E5%9F%BA%E7%A1%80%E5%91%BD%E4%BB%A4)
   + [K8S创建资源yaml文件详解](https://github.com/alvaxu/cidstudyforum/wiki/K8S%E5%88%9B%E5%BB%BA%E5%AF%B9%E8%B1%A1Yaml%E6%96%87%E4%BB%B6%E8%AF%A6%E8%A7%A3)  
   + [POD不在running状态的问题](https://github.com/alvaxu/cidstudyforum/wiki/%E5%A6%82%E6%9E%9C%E6%9C%89POD%E5%87%BA%E9%97%AE%E9%A2%98%E4%B8%8D%E5%9C%A8running%E7%8A%B6%E6%80%81%E5%B0%9D%E8%AF%95%E8%A7%A3%E5%86%B3%E6%AD%A5%E9%AA%A4(beta))  
+  + [k8s中如何通过Service及Kube dns进行后端服务的寻址](https://github.com/alvaxu/cidstudyforum/wiki/k8s%E4%B8%AD%E5%A6%82%E4%BD%95%E9%80%9A%E8%BF%87Service%E5%8F%8AKube-dns%E8%BF%9B%E8%A1%8C%E5%90%8E%E7%AB%AF%E6%9C%8D%E5%8A%A1%E7%9A%84%E5%AF%BB%E5%9D%80)
 
 ## 微服务发布
 
