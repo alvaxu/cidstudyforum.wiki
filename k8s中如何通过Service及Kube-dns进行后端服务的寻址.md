@@ -42,4 +42,12 @@ Kubernetes Service 定义了这样一种抽象：一个 Pod 的逻辑分组，�
 ## 3. 后端服务寻址举例
 ### 1）创建后端服务，相关Service
 鉴于大家对创建后端服务及Service的过程都比较熟悉，此处略过；
-### 2）查看相关Service对象
+### 2）查看相关Service对象，可以看到对应的Service名称有一个相对应的ClusterIP，而Service与ClusterIP的对应关系则是保存与Kube-DNS中: 
+![](https://github.com/alvaxu/cidstudyforum/blob/master/image/Get%20service%20demo.jpg)
+### 3）通过iptables可以查看对应的ClusterIP的寻址路径：
+![](https://github.com/alvaxu/cidstudyforum/blob/master/image/Iptables%20prerouting.jpg)
+![](https://github.com/alvaxu/cidstudyforum/blob/master/image/kube-service.jpg)
+![](https://github.com/alvaxu/cidstudyforum/blob/master/image/kube-svc-product.jpg)
+![](https://github.com/alvaxu/cidstudyforum/blob/master/image/product_prthq.jpg)
+![](https://github.com/alvaxu/cidstudyforum/blob/master/image/product_bx7nm.jpg)
+至此，通过Service到ClusterIP，再到iptables的对应链路，最后到达对应的Endpoint的IP地址，一个完整的寻址过程已经完成
