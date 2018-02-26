@@ -33,8 +33,10 @@
   + [更改ubuntu软件源解决apt下载缓慢问题](https://github.com/alvaxu/cidstudyforum/wiki/%E6%9B%B4%E6%94%B9Ubuntu%E8%BD%AF%E4%BB%B6%E6%BA%90%EF%BC%8C%E8%A7%A3%E5%86%B3%E4%B8%8B%E8%BD%BD%E7%BC%93%E6%85%A2%E9%97%AE%E9%A2%98)  
 
   + [配置阿里云容器镜像解决镜像下载缓慢问题](https://github.com/alvaxu/cidstudyforum/wiki/%E9%85%8D%E7%BD%AE%E9%98%BF%E9%87%8C%E4%BA%91%E5%AE%B9%E5%99%A8%E9%95%9C%E5%83%8F)
+
   + [完全复制虚拟机以后如何调通网络]  
 (https://github.com/alvaxu/cidstudyforum/wiki/%E5%AE%8C%E5%85%A8%E5%A4%8D%E5%88%B6%E8%99%9A%E6%8B%9F%E6%9C%BA%E4%BB%A5%E5%90%8E%E5%A6%82%E4%BD%95%E8%B0%83%E9%80%9A%E7%BD%91%E7%BB%9C)
+
 ## Docker练习指导与常见问题
 
   +   [文档：Docker Registry 分享文档](https://github.com/alvaxu/cidstudyforum/blob/master/Docker%20Registry%20%E5%88%86%E4%BA%AB%E6%96%87%E6%A1%A3.docx)
