@@ -27,3 +27,11 @@ docker cp /www/runoob 96f7f14e99ab:/www/
 
 ## 将容器96f7f14e99ab的/www目录拷贝到主机的/tmp目录中。
 docker cp  96f7f14e99ab:/www /tmp/
+
+
+# 附:常用的Docker命令
+保存镜像：docker save -o /opt/mysql:latest.tar mysql:latest
+
+加载镜像：docker load -i /opt/redis\:latest.tar
+
+进入容器内部：docker exec -it c849fa0c159a bash
