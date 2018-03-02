@@ -90,5 +90,4 @@
 
 ![](images/chandao-11.png)
 
-3. 保存就OK啦。
-4. ​
+3. 保存就OK啦。​
