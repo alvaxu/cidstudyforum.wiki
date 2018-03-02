@@ -66,4 +66,6 @@
 ## 其他问题与解决
 
   + [sprint three meetings'definition](https://github.com/alvaxu/cidstudyforum/wiki/Sprint)
+  + [CID禅道常用方法总结](https://github.com/alvaxu/cidstudyforum/wiki/CID%E7%A6%85%E9%81%93%E5%B8%B8%E7%94%A8%E6%96%B9%E6%B3%95%E6%80%BB%E7%BB%93)
+
 
