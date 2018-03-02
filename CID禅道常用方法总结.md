@@ -50,7 +50,7 @@
 
 2. 填写需求：
 
-![](images/chandao-5.jpg)
+![](images/chandao-5.png)
 
 `由谁评审`选择`不需要评审`
 
