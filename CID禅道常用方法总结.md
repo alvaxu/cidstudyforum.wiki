@@ -90,4 +90,34 @@
 
 ![](images/chandao-11.png)
 
-3. 保存就OK啦。​
+3. 保存就OK啦。
+
+#### PO
+
+#####如果我要查看这个迭代中任务完成情况，我要怎么做？
+
+1. 项目->选择迭代的项目：
+
+![](images/chandao-12.png)
+
+2. 选择看板：
+
+![](images/chandao-13.png)
+
+3. 显示：
+
+![](images/chandao-14.png)
+
+#####如果我要查看某个迭代中团队成员的工作量安排情况，如何看？
+
+1. 项目->选择迭代的项目：
+
+![](images/chandao-12.png)
+
+2. 选择分组查看->指派给分组
+
+![](images/chandao-15.png)
+
+3. 选择“所有”，即可查看整个团队这个sprint的工作量
+
+![](images/chandao-16.png)
