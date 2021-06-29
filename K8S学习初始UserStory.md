@@ -6,7 +6,7 @@ Welcome to the cidstudyforum wiki!
 
    Action
 
-   AC 1：按照王春晓提供的文档和虚机镜像模板，安装k8s的master和node1到两个ubuntu虚机上（用oracle vm virtualbox管理器），了解k8s的基本操作工具kubectl等
+   AC 1：按照XXX提供的文档和虚机镜像模板，安装k8s的master和node1到两个ubuntu虚机上（用oracle vm virtualbox管理器），了解k8s的基本操作工具kubectl等
 
    AC 2: 按照https://segmentfault.com/a/1190000004861499 和 http://blog.csdn.net/opensure/article/details/46595243 的指导，完成kubernetes实战-基于redis和docker的留言簿案例
 
