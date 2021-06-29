@@ -30,13 +30,11 @@
 
 选择`项目`TAB项，进入项目页面，如下图，选择右上角的`添加项目`：
 
-![](images/chandao-1.png)
+
 
 填写方法如下所示：
 
-![](images/chandao-2.png)
 
-![](images/chandao-3.png)
 
 #### 非管理员
 
@@ -46,11 +44,11 @@
 
 1. 产品 -> 需求 -> 提需求：
 
-   ![](images/chandao-4.png)
+
 
 2. 填写需求：
 
-![](images/chandao-5.png)
+
 
 `由谁评审`选择`不需要评审`
 
@@ -60,19 +58,18 @@
 
 1. 项目 -> 选择要添加需求的sprint ->点击进入：
 
-![](images/chandao-6.png)
+
 
 2. 点击`需求`
 
-![](images/chandao-7.png)
+
 
 3. 选择`关联需求`
 
-![](images/chandao-8.png)
+
 
 4. 选择对应的需求，点击保存：
 
-![](images/chandao-9.png)
 
 5. OK啦
 
@@ -80,7 +77,7 @@
 
 1. 项目 -> 选择对应项目-> 需求 ->选择一条需求，进行任务拆解：
 
-![](images/chandao-10.png)
+
 
 
 
@@ -88,7 +85,7 @@
 
 2. 填写任务信息：
 
-![](images/chandao-11.png)
+
 
 3. 保存就OK啦。
 
@@ -98,26 +95,24 @@
 
 1. 项目->选择迭代的项目：
 
-![](images/chandao-12.png)
-
+![](
+images/chandao-12.png)
 2. 选择看板：
 
-![](images/chandao-13.png)
+
 
 3. 显示：
 
-![](images/chandao-14.png)
+
 
 ##### 如果我要查看某个迭代中团队成员的工作量安排情况，如何看？
 
 1. 项目->选择迭代的项目：
 
-![](images/chandao-12.png)
+
 
 2. 选择分组查看->指派给分组
 
-![](images/chandao-15.png)
+
 
 3. 选择“所有”，即可查看整个团队这个sprint的工作量
-
-![](images/chandao-16.png)
